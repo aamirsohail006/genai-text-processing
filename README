@@ -1,0 +1,72 @@
+# 🌍 Generative AI for Text Generation, Text Summarisation and Multilingual Translation
+
+A working prototype that uses pretrained Hugging Face models for text generation, document summarisation, and multilingual translation (English → 5+ Indian languages).
+
+**Authors:** Aamir, Abhay, Bhavishya  
+**Guide:** Mr. Shantanu Bindewari  
+**Institution:** IILM University Greater Noida  
+**Course:** B.Tech CSE — Academic Year 2026–2027
+
+---
+
+## 📌 Overview
+
+This project demonstrates how Generative AI can assist with everyday text tasks:
+
+- **Text Generation** — FLAN-T5 (instruction-tuned Transformer) generates factual paragraphs from a prompt.
+- **Text Summarisation** — BART extracts key points from long documents.
+- **Multilingual Translation** — NLLB-200 (Meta AI) translates English into 5+ native Indian languages.
+- **Typo Correction** — automatically fixes spelling errors before processing.
+- **Output Length Control** — choose between Short, Medium, or Long outputs.
+
+The interface is built with **Gradio** and runs on **PyTorch** through **Hugging Face Transformers**.
+
+---
+
+## 🌐 Supported Indian Languages
+
+NLLB-200 supports translation into the following Indian languages in this prototype:
+
+| Language   | NLLB Code   |
+|------------|-------------|
+| Hindi      | `hin_Deva`  |
+| Bengali    | `ben_Beng`  |
+| Tamil      | `tam_Taml`  |
+| Telugu     | `tel_Telu`  |
+| Marathi    | `mar_Deva`  |
+| Gujarati   | `guj_Gujr`  |
+| Kannada    | `kan_Knda`  |
+| Malayalam  | `mal_Mlym`  |
+| Punjabi    | `pan_Guru`  |
+| Odia       | `ori_Orya`  |
+| Assamese   | `asm_Beng`  |
+
+---
+
+## 🚀 Live Demo
+
+You can run the prototype in two ways:
+
+### 1. Google Colab (Recommended)
+Open the Colab notebook and run the cells. The app launches with a public Gradio link.
+
+*(Replace this line with your Colab share link once available)*
+
+### 2. Locally on Your Machine
+Follow the installation instructions below.
+
+---
+
+## 🛠️ Installation
+
+### Requirements
+- Python 3.9 or higher
+- pip
+- Internet connection (for downloading pretrained models)
+
+### Steps
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/aamirsohail006/genai-text-processing.git
+   cd genai-text-processing
